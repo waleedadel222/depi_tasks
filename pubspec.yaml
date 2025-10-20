@@ -45,6 +45,29 @@ dependencies:
   hive: ^2.2.3
   hive_flutter: ^1.1.0
 
+  # HTTP client for making API requests
+  dio: ^5.4.0
+  # Service locator for dependency injection
+  get_it: ^7.6.4
+  # Caching network images
+  cached_network_image: ^3.3.0
+  # Loading shimmer effect
+  shimmer: ^3.0.0
+  firebase_auth: ^6.1.0
+  firebase_core: ^4.2.0
+  animated_text_kit: ^4.2.2
+  equatable: ^2.0.5
+
+  cloud_firestore: ^6.0.3
+  firebase_storage: ^13.0.3
+  image_picker: ^1.0.7
+
+  firebase_messaging: ^16.0.1
+
+  flutter_local_notifications: ^19.4.1
+  http: ^1.5.0
+  permission_handler: ^12.0.1
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
